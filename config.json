@@ -1,0 +1,15 @@
+{
+  "settings": {
+    "timeout_sec": 5,
+    "latency_warn_ms": 800,
+    "latency_crit_ms": 2000,
+    "log_file": "system_health_log.txt",
+    "discord_webhook_url": ""
+  },
+  "targets": [
+    { "name": "JPMorgan",       "url": "https://www.jpmorganchase.com" },
+    { "name": "Google DNS",     "url": "https://dns.google" },
+    { "name": "Cloudflare DNS", "url": "https://1.1.1.1" },
+    { "name": "Local Service",  "url": "http://localhost:8080" }
+  ]
+}

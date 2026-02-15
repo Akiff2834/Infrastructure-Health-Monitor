@@ -1,0 +1,4 @@
+requests==2.31.0
+colorama==0.4.6
+# No extra libraries needed — Discord alerts use the requests library above
+
